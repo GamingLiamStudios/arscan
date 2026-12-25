@@ -1,6 +1,1 @@
-.cache/
-build/
-
-.vscode/
-.vs/
-.idea/
+/target

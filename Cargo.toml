@@ -1,0 +1,16 @@
+[package]
+name = "arscan"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tracing = "0.1"
+tracing-subscriber = "0.3"
+thiserror = "2.0"
+
+egui = { version = "0.38", features = ["default_fonts"] }
+#eframe = "0.38"
+egui-wgpu = { version = "0.38", features = ["winit", "wayland"] }
+egui-winit = "0.38"
+
+pollster = "1.0"
